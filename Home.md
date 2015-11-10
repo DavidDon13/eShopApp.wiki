@@ -5,6 +5,8 @@ This is a simple Enterprise Java Application that I made during my time in colle
 Functionality & Features:
 - Database CRUD functionality for users & products
 - MVC architecture
+- Single Page Application
+- Mobile friendly
 - Utilizes entity manager, stateless & stateful beans
 - Store shopping cart in session
 - Administrative control to restrict access to certain views
