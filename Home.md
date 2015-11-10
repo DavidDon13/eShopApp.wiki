@@ -1,8 +1,13 @@
 Welcome to the eShopApp wiki!
 
+![](http://daviddonnellan.com/wp-content/uploads/2015/11/Capture.png)
+
+**Overview**
 This is a simple Enterprise Java Application that I made during my time in college. I used AngularJS and Bootstrap3 for the front-end. 
 
-Functionality & Features:
+![](http://daviddonnellan.com/wp-content/uploads/2015/11/Capture2.png)
+
+**Functionality & Features:**
 - Database CRUD functionality for users & products
 - MVC architecture
 - Single Page Application
@@ -15,4 +20,4 @@ Functionality & Features:
 
 I received 36/40 for this project.
 
-Status: Complete
+**Status:** Complete
