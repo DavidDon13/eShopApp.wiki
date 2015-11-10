@@ -1,0 +1,16 @@
+Welcome to the eShopApp wiki!
+
+This is a simple Enterprise Java Application that I made during my time in college. I used AngularJS and Bootstrap3 for the front-end. 
+
+Functionality & Features:
+- Database CRUD functionality for users & products
+- MVC architecture
+- Utilizes entity manager, stateless & stateful beans
+- Store shopping cart in session
+- Administrative control to restrict access to certain views
+- Logging
+- Basic OWASP security
+
+I received 36/40 for this project.
+
+Status: Complete
